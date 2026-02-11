@@ -1,0 +1,362 @@
+/* =========================
+   BLOG SECTION
+========================= */
+.blog-section {
+  background: #000;
+  padding: 64px 80px;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .blog-section {
+    padding: 64px 32px;
+  }
+
+  /* pesronse */
+ 
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .blog-section {
+    padding: 48px 20px;
+  }
+
+  /* respne */
+
+}
+
+/* =========================
+   HEADER
+========================= */
+.creations-header {
+  max-width: 1280px;
+  margin-bottom: 48px;
+}
+
+.creations-label {
+  font-family: Orbitron;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: #A882FF;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.creations-title {
+  font-family: Orbitron;
+  font-weight: 900;
+  font-size: 48px;
+  line-height: 64px;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.creations-desc {
+  font-family: Lato;
+  font-size: 20px;
+  line-height: 28px;
+  color: #DBDBDB;
+  max-width: 640px;
+}
+
+/* =========================
+   BLOG CARD
+========================= */
+.blog-card {
+  background: transparent;
+  color: #fff;
+  transition: transform .3s ease;
+}
+
+.blog-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 16px;
+}
+
+.blog-card h3 {
+  font-family: Orbitron;
+  font-size: 18px;
+  line-height: 26px;
+  margin-bottom: 8px;
+
+  /* TEXT TRUNCATION */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* .blog-card a {
+  font-family: Orbitron;
+  font-size: 14px;
+  text-decoration: none;
+  color: #fff;
+} */
+
+.blog-card:hover {
+  transform: translateY(-6px);
+}
+
+/*  */
+
+/* =========================
+   BLOG CARD HOVER EFFECTS
+========================= */
+
+/* Image zoom */
+.blog-card img {
+  transition: transform 2.0s ease;
+  /* 0.4 */
+}
+
+.blog-card:hover img {
+  transform: scale(1.20);
+  /* 1.08 */
+}
+
+/* Read more gradient hover */
+.blog-card a {
+  position: relative;
+  display: inline-block;
+  font-family: Orbitron;
+  font-size: 14px;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+/* Gradient text on hover */
+.blog-card:hover a {
+  background: linear-gradient(
+    101.67deg,
+    #93C3FD 0%,
+    #7D86ED 45.89%,
+    #5B63ED 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Smooth card lift */
+.blog-card {
+  transition: transform 0.3s ease;
+}
+
+/* .blog-card:hover {
+  transform: translateY(-6px);
+} */
+
+/* Prevent image overflow */
+.blog-card img {
+  border-radius: 16px;
+}
+
+.blog-card {
+  overflow: hidden;
+}
+
+.read-more,
+.read-more:hover,
+.read-more:focus,
+.read-more:active {
+  text-decoration: none;
+}
+
+/*  */
+.blog-card-img {
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.blog-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+/* Desktop hover */
+.blog-card:hover .blog-card-img img {
+  transform: scale(1.08);
+}
+
+/* Mobile touch */
+.blog-card:active .blog-card-img img,
+.blog-card:focus-within .blog-card-img img {
+  transform: scale(1.08);
+}
+
+
+.read-more {
+  font-family: Orbitron;
+  font-size: 16px;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: all 0.4s ease;
+}
+
+/* Gradient hover */
+.blog-card:hover .read-more,
+.blog-card:active .read-more,
+.blog-card:focus-within .read-more {
+  background: linear-gradient(90deg, #8f5bff, #2fdcff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Arrow animation */
+.read-more span {
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover .read-more span,
+.blog-card:active .read-more span,
+.blog-card:focus-within .read-more span {
+  transform: translate(6px);
+ 
+}
+
+.blog-card {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* blog sec e */
+
+/* take sec s */
+
+/* ===============================
+   TAKE ACTION SECTION
+================================ */
+
+.take-action-section {
+  background: #000;
+  padding: 54px 80px;
+  overflow: hidden;
+}
+
+.take-action-container {
+  max-width: 1280px;
+  /* height: 364px !important; */
+  background: #232323;
+  border-radius: 32px;
+  padding: 0px 40px;
+}
+
+/* TEXT */
+.take-label {
+  font-family: Orbitron;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: #A882FF;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.take-title {
+  font-family: Orbitron;
+  font-size: 48px;
+  line-height: 64px;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.take-desc {
+  font-family: Lato;
+  font-size: 18px;
+  line-height: 28px;
+  color: #DBDBDB;
+  max-width: 520px;
+  margin-bottom: 32px;
+}
+
+/* BUTTON */
+.take-btn {
+  padding: 14px 32px;
+  border-radius: 12px;
+  font-family: Orbitron;
+  font-size: 16px;
+  color: #fff;
+  background: linear-gradient(
+    101.67deg,
+    #93C3FD 0%,
+    #7D86ED 45.89%,
+    #5B63ED 100%
+  );
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.take-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(147,195,253,0.3);
+}
+
+/* IMAGE */
+.take-image {
+  width: 653px;
+  height: 522px;
+  max-width: 100%;
+  object-fit: contain;
+  overflow: visible;
+}
+
+/* ===============================
+   TABLET (≤ 991px / 768px)
+================================ */
+
+@media (max-width: 991px) {
+  .take-action-section {
+    padding: 40px 32px;
+  }
+
+  .take-action-container {
+    padding: 64px 32px;
+  }
+
+  .take-title {
+    font-size: 40px;
+    line-height: 56px;
+  }
+}
+
+/* ===============================
+   MOBILE (≤ 767px)
+================================ */
+
+@media (max-width: 767px) {
+  .take-action-section {
+    padding: 32px 20px;
+  }
+
+  .take-action-container {
+    padding: 40px 20px;
+  }
+
+  .take-title {
+    font-size: 32px;
+    line-height: 44px;
+  }
+
+  .take-desc {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .image-content {
+    order: -1; /* Image on top */
+  }
+
+  .take-image {
+    width: 100%;
+    height: auto;
+  }
+}
+
